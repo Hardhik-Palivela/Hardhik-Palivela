@@ -1,4 +1,4 @@
-## Welcome to my github profile 👋
+## Welcome to my Github Profile 👋
 
 <!--
 **Hardhik-Palivela/Hardhik-Palivela** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
